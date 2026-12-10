@@ -6,7 +6,6 @@ Hero Booking Bar, Rooms and Suites Grid, Exclusive Offer Cards, Curated Amenitie
 ![QuickStay - Hotel Website Template](./assets/quickstay-preview-thumbnail-2.png)
 ![QuickStay - Hotel Website Template](./assets/quickstay-preview-thumbnail-3.png)
 ![QuickStay - Hotel Website Template](./assets/quickstay-preview-thumbnail-4.png)
-![QuickStay - Hotel Website Template](./assets/quickstay-preview-thumbnail-5.png)
 
 **Live Demo:**
 [https://quickstay.prebuiltui.com](https://quickstay.prebuiltui.com?utm_source=github&utm_medium=readme)
